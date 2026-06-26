@@ -54,6 +54,3 @@ python sales_prediction.py
 
 This project demonstrates how Machine Learning can predict sales using advertising data and help businesses make better marketing decisions.
 
-## Author
-
-Your Name
